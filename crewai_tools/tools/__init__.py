@@ -125,3 +125,5 @@ from .zapier_action_tool.zapier_action_tool import ZapierActionTools
 from .parallel_tools import (
     ParallelSearchTool,
 )
+
+from .spix_tool.spix_tool import SpixCallTool, SpixSMSTool, SpixEmailTool

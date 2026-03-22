@@ -95,4 +95,7 @@ from .tools import (
     YoutubeVideoSearchTool,
     ZapierActionTools,
     ParallelSearchTool,
+    SpixCallTool,
+    SpixSMSTool,
+    SpixEmailTool,
 )
